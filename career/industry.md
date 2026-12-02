@@ -101,9 +101,10 @@ with their code. See [releasing data and code](../publishing/data-and-code-relea
 | [US-RSE](https://us-rse.org/), [Society of Research Software Engineering](https://society-rse.org/) | Research software engineering communities |
 
 **Mitacs Accelerate as a bridge.** Mitacs folded its Elevate postdoctoral program into
-Accelerate on 1 April 2025. A postdoc internship unit is worth $20,000, and the partner
-organization contributes $10,000 of it. See the
-[Elevate transition page](https://www.mitacs.ca/en/programs/elevate/program-details).
+Accelerate on 1 April 2025. A postdoc internship unit is worth $20,000, with up to $60,000
+a year in Mitacs funding; the partner organization pays part of each unit. See the
+[Elevate transition page](https://www.mitacs.ca/en/programs/elevate/program-details)
+(checked 2026-12-02).
 
 **Networking.** Many industry hires come through people. Ask for informational interviews:
 20 minutes about someone's work, not a request for a job. Use CNS and lab alumni,

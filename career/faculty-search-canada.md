@@ -28,7 +28,7 @@ before you act on it.
 | 2025 | Canada Postdoctoral Research Award (CPRA) | The CRTAS postdoctoral award: $70K per year for 24 months. It replaced Banting and the separate CIHR, NSERC and SSHRC postdoctoral fellowships. | [NSERC: CPRA](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-postdoctoral-research-award-program) |
 | Nov 2025 | Budget 2025 international recruitment | $1B over 13 years for international research chairs and up to $120M for international assistant professors, from 2026–27. Expect more funded lines, aimed partly at researchers abroad. | [Budget 2025, chapter 1](https://budget.canada.ca/2025/report-rapport/chap1-en.html) |
 | 2025–26 | Canada Impact+ Emerging Leaders | Federal funds ($100K per year for 6 years, paid to the institution) for tenure-track hires of early-career researchers who now work abroad. You apply through university job ads. The Impact+ Research Chairs are now the Eddie Goldenberg Research Chairs. | [Canada Impact+](https://www.canada.ca/en/impact-plus-chairs.html) |
-| 2025–26 | Canada Research Chairs (CRC) changes | A Tier 2 nominee must be within 10 years of their first independent academic research-related appointment, not of the PhD. Nominations are continuous after the April 2026 cycle. Random recruitment audits start in 2026. | [CRC: nominate a chair](https://www.chairs-chaires.gc.ca/program-programme/nomination-mise_en_candidature-eng.aspx), [CRC updates (PDF)](https://www.chairs-chaires.gc.ca/program-programme/updates-mises_a_jour/pdf/2025/CRCP_Program_Enhancements_and_updates_E.pdf) |
+| 2025–26 | Canada Research Chairs (CRC) changes | A Tier 2 nominee must be within 10 years of their first independent academic research-related appointment, not of the PhD. Nominations are continuous after the April 2026 cycle. Random recruitment audits start in 2026. Old PhD-based wording still appears in some ads. | [CRC: nominate a chair](https://www.chairs-chaires.gc.ca/program-programme/nomination-mise_en_candidature-eng.aspx), [CRC updates (PDF)](https://www.chairs-chaires.gc.ca/program-programme/updates-mises_a_jour/pdf/2025/CRCP_Program_Enhancements_and_updates_E.pdf) |
 | 2025–27 | Canadian Common CV → Tri-Agency CV | The narrative Tri-Agency CV replaces the CCV one competition at a time. The CIHR Project Grant will not use it before Fall 2027. | [CIHR update](https://cihr-irsc.gc.ca/e/54668.html) |
 
 ### Immigration
@@ -51,7 +51,9 @@ now CAPS-ACPP at [capsacpp.ca](https://capsacpp.ca/). NSERC moved to
 
 A full tenure-track cycle takes about a year. The [application year](application-year.md)
 page maps it onto a two-year fellowship. Medicine, hospitals and research institutes post
-all year. Chair-linked hires follow the CRC and Impact+ intakes.
+all year. Chair-linked hires follow the CRC and Impact+ intakes, and Québec hires often follow
+the FRQ cycles. Many ads say "review begins" on a date and stay open until the position is
+filled, so a passed review date does not always mean the ad is closed.
 
 ## Canada-specific hiring rules
 
@@ -88,7 +90,7 @@ pages of the places you want.
 | [HigherEdJobs Canada](https://www.higheredjobs.com/canada/) | International | Aggregator with alerts. |
 | Institution HR pages | One institution | Some ads appear only here. |
 
-Many Québec ads expect the new hire to work in French within a few years. See [French at work](#quebec).
+Many Québec ads expect the new hire to work in French within a few years. See [French at work](#quebec-french).
 
 ## Open national resources
 
@@ -173,6 +175,7 @@ immigration advisor early.
 (quebec)=
 ## Québec
 
+(quebec-french)=
 ### French at work
 
 The [Charter of the French Language](https://www.legisquebec.gouv.qc.ca/fr/pdf/lc/C-11.pdf),

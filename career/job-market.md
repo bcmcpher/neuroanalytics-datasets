@@ -47,7 +47,7 @@ person to write it — open a PR.
 
 ## Related
 
-- [The faculty search in Canada](faculty-search-canada.md) — rules, calendar, job boards, start-up
+- [The faculty search in Canada](faculty-search-canada.md) — rules, job boards, start-up, Québec
 - [The application year](application-year.md) — the faculty timeline
 - [Application materials](application-materials.md) — statements, dossier and CV
 - [Industry careers](industry.md) — CV to résumé, certifications, the search

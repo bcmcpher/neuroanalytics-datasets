@@ -21,7 +21,8 @@ if you are eligible.
 
 A first round in the fall of Year 1 is possible if your record is ready. It is practice,
 and it sometimes succeeds. Medicine, hospitals and research institutes hire off-cycle, and
-chair-linked hires follow the CRC and Impact+ intakes.
+chair-linked hires follow the intakes of the Canada Research Chairs (CRC) and the federal
+Canada Impact+ recruitment program.
 
 ## Year 1: build the case
 
@@ -39,7 +40,7 @@ most of the outcome is set here.
 - **Visibility.** Keep an [ORCID](https://orcid.org/) record and a simple website. Give
   talks at [CAN](https://can-acn.org/meeting/),
   [OHBM](https://www.humanbrainmapping.org/) and [SfN](https://www.sfn.org/).
-- **CCV.** Start a [Canadian Common CV](https://ccv-cvc.ca/) now; it is slow to complete.
+- **CCV.** Start a [Canadian Common CV (CCV)](https://ccv-cvc.ca/) now; it is slow to complete.
 
 ## Summer: assemble the package
 
@@ -54,10 +55,15 @@ Work on this from June to August before you apply. Draft each document once, the
    [CAN Neurojobs](https://can-acn.org/neuroscience-academic-positions/).
 4. Start a tracking sheet with each deadline, the documents it needs, and its status.
 5. Send each referee a packet: your CV, your statements, your target list and the deadlines.
+6. If you are targeting Québec, ask the departments early about the
+   [FRQ research scholar awards](https://frq.gouv.qc.ca/en/). The Junior 1 award is tied to
+   the hiring institution, and its deadlines fall in late summer and autumn, before most
+   offers. Check the current cycle on the FRQ site.
 
 ## Fall: apply
 
-Applications run from September to December, and some deadlines fall in January.
+Postings appear from August, and most deadlines fall from October to January. Many ads say
+"review begins" on a date and stay open until the position is filled.
 
 - **Tailor each application.** Name the department's strengths, the people you would work
   with, and the courses you could teach.
@@ -65,9 +71,6 @@ Applications run from September to December, and some deadlines fall in January.
   [CRC Tier 2](https://www.chairs-chaires.gc.ca/program-programme/nomination-mise_en_candidature-eng.aspx)
   and [Canada Impact+](https://www.canada.ca/en/impact-plus-chairs.html) ads against the
   current rules.
-- **Québec hires.** The
-  [FRQ Junior 1 research scholar award](https://frq.gouv.qc.ca/en/program/research-scholars-cb-2027-2028/)
-  has deadlines in August and October, and it is tied to the hiring institution. Ask early.
 - **Keep working.** Send news mid-cycle, such as an accepted paper. Draft the job talk now;
   there is no time in January.
 
@@ -77,10 +80,11 @@ Applications run from September to December, and some deadlines fall in January.
   talk, and a teaching demonstration. See [interviews](faculty-search-canada.md#interviews).
 - **March to May.** Offers arrive. Ask for the offer in writing and for time to decide.
 - **Negotiate.** Use the federal and provincial sources in
-  [start-up funds](faculty-search-canada.md#start-up-funds-and-negotiation): a JELF
-  nomination, chair eligibility, the salary step, teaching relief, space, compute and
+  [start-up funds](faculty-search-canada.md#start-up-funds-and-negotiation): a nomination to
+  the CFI John R. Evans Leaders Fund (JELF), chair eligibility, the salary step, teaching relief, space, compute and
   students.
-- **International hires.** The academic LMIA and the work permit take time. Agree on a
+- **International hires.** The academic Labour Market Impact Assessment (LMIA) and the work
+  permit take time. Agree on a
   realistic start date.
 - **July or later.** The appointment starts. If that falls after your fellowship ends,
   arrange the bridge now.

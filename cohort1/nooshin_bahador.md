@@ -1,7 +1,5 @@
 # Nooshin Bahador
 
-<img src="https://github.com/nbahador/nbahador.github.io/blob/main/assets/img/image.jpg?raw=true" width="150" alt="Nooshin Bahador Logo"/>
-
 Welcome to my profile! I'm a Computer Science Engineer (PhD) with extensive experience in data analysis, especially in the healthcare industry.
 
 You can find more of my work and projects on my [GitHub](https://github.com/nbahador).
@@ -67,8 +65,8 @@ Bahador, N., & Lankarany, M. (2025). Chirp localization via fine-tuned transform
 ### Sample Generated Spectrogram
 
 <div style="display: flex; justify-content: space-between; gap: 20px;">
-	<img src="https://github.com/nbahador/chirp_spectrogram_generator/blob/main/Usage_Example/spectrogram_4.png" alt="Sample Generated Spectrogram" width="300" height="200" />
-	<img src="https://github.com/nbahador/chirp_spectrogram_generator/blob/main/Usage_Example/Samples.jpg" alt="Sample Generated Spectrograms" width="400" height="200" />
+	<img src="https://raw.githubusercontent.com/nbahador/chirp_spectrogram_generator/main/Usage_Example/spectrogram_4.png" alt="Sample Generated Spectrogram" width="300" height="200" />
+	<img src="https://raw.githubusercontent.com/nbahador/chirp_spectrogram_generator/main/Usage_Example/Samples.jpg" alt="Sample Generated Spectrograms" width="400" height="200" />
 </div>
 
 ### Sample Generated Label

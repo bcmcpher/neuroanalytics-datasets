@@ -170,6 +170,11 @@ project:
     - title: Program and Career
       children:
         - file: career/job-market.md
+        - file: career/faculty-search-canada.md
+        - file: career/application-year.md
+        - file: career/application-materials.md
+        - file: career/institutional-resources.md
+        - file: career/industry.md
         - file: career/conferences-and-community.md
     - title: External Resources
       children:

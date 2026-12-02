@@ -6,21 +6,42 @@ collects the national rules and the resources that are open to everyone. Two com
 pages cover [application materials](application-materials.md) and the
 [institutional resources](institutional-resources.md) at each university.
 
+A CNS fellowship lasts two years, so the changes below are the ones that landed during a
+single fellowship. A [companion page](application-year.md) walks through the application
+year itself.
+
 :::{important} Links checked 2026-12-02
-Federal programs changed a lot in 2025–26. Much advice online, including many university
-guides, predates these changes. Check a posting against the current rules before you act
-on it.
+Federal and Québec programs changed a lot in 2024–26. Much advice online, including many
+university guides, predates these changes. Check a posting against the current rules
+before you act on it.
 :::
 
-## What changed in 2025–26
+## What changed in 2024–26
 
-| Change | What it means | Source |
-|---|---|---|
-| Canada Research Chairs (CRC) Tier 2 eligibility | A nominee must be within 10 years of their first independent academic research-related appointment. The count no longer starts at the PhD. Old wording still appears in some ads. | [CRC: nominate a chair](https://www.chairs-chaires.gc.ca/program-programme/nomination-mise_en_candidature-eng.aspx) |
-| Canada Postdoctoral Research Award (CPRA) | One tri-agency postdoctoral award, $70K per year for 24 months. It replaced Banting and the separate CIHR, NSERC and SSHRC postdoctoral fellowships in 2025. | [NSERC: CPRA](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-postdoctoral-research-award-program) |
-| Canada Impact+ Emerging Leaders | Federal funds ($100K per year for 6 years, paid to the institution) for tenure-track hires of early-career researchers who now work abroad. You apply through university job ads. The Impact+ Research Chairs are now the Eddie Goldenberg Research Chairs. | [Canada Impact+](https://www.canada.ca/en/impact-plus-chairs.html) |
-| Express Entry, researchers category | A public policy of 17 November 2026 lets research work paid by stipend count as experience under NOC 41200. | [IRCC public policy](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/public-policies/remove-barriers-researchers-express-entry.html) |
-| Canadian Common CV → Tri-Agency CV | The narrative Tri-Agency CV replaces the CCV one competition at a time. The CIHR Project Grant will not use it before Fall 2027. | [CIHR update](https://cihr-irsc.gc.ca/e/54668.html) |
+### Funding and hiring
+
+| When | Change | What it means | Source |
+|---|---|---|---|
+| May 2024 | Policy on Sensitive Technology Research and Affiliations of Concern (STRAC) | For a grant that advances a listed sensitive technology area, every named member attests to having no tie to a Named Research Organization. Neuroscience overlaps mainly through neurotechnology, brain-computer interfaces and AI. | [STRAC policy](https://science.gc.ca/site/science/en/safeguarding-your-research/guidelines-and-tools-implement-research-security/sensitive-technology-research-and-affiliations-concern/policy-sensitive-technology-research-and-affiliations-concern) |
+| Sep 2024 | Tri-agency award values raised (Budget 2024) | Postdoctoral awards rose to $70K, PhD awards to $40K and master's awards to $27K. Budget trainee stipends at these levels. | [CIHR: award values](https://cihr-irsc.gc.ca/e/53988.html) |
+| Mar 2025 | Canada Research Training Awards Suite (CRTAS) | Eleven scholarship and fellowship programs merge into one suite. | [Announcement](https://www.canada.ca/en/innovation-science-economic-development/news/2025/03/government-of-canada-optimizes-approaches-to-support-the-next-generation-of-researchers.html) |
+| 2025 | Canada Postdoctoral Research Award (CPRA) | The CRTAS postdoctoral award: $70K per year for 24 months. It replaced Banting and the separate CIHR, NSERC and SSHRC postdoctoral fellowships. | [NSERC: CPRA](https://nserc-crsng.canada.ca/en/funding-opportunity/canada-postdoctoral-research-award-program) |
+| Nov 2025 | Budget 2025 international recruitment | $1B over 13 years for international research chairs and up to $120M for international assistant professors, from 2026–27. Expect more funded lines, aimed partly at researchers abroad. | [Budget 2025, chapter 1](https://budget.canada.ca/2025/report-rapport/chap1-en.html) |
+| 2025–26 | Canada Impact+ Emerging Leaders | Federal funds ($100K per year for 6 years, paid to the institution) for tenure-track hires of early-career researchers who now work abroad. You apply through university job ads. The Impact+ Research Chairs are now the Eddie Goldenberg Research Chairs. | [Canada Impact+](https://www.canada.ca/en/impact-plus-chairs.html) |
+| 2025–26 | Canada Research Chairs (CRC) changes | A Tier 2 nominee must be within 10 years of their first independent academic research-related appointment, not of the PhD. Nominations are continuous after the April 2026 cycle. Random recruitment audits start in 2026. | [CRC: nominate a chair](https://www.chairs-chaires.gc.ca/program-programme/nomination-mise_en_candidature-eng.aspx), [CRC updates (PDF)](https://www.chairs-chaires.gc.ca/program-programme/updates-mises_a_jour/pdf/2025/CRCP_Program_Enhancements_and_updates_E.pdf) |
+| 2025–27 | Canadian Common CV → Tri-Agency CV | The narrative Tri-Agency CV replaces the CCV one competition at a time. The CIHR Project Grant will not use it before Fall 2027. | [CIHR update](https://cihr-irsc.gc.ca/e/54668.html) |
+
+### Immigration
+
+| When | Change | What it means | Source |
+|---|---|---|---|
+| 2024–26 | Study permit cap | Master's and PhD students were brought under the cap in 2025. From 1 January 2026 they are exempt again. Recruiting international graduate students is easier than in 2025. | [IRCC notice](https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2026-provincial-territorial-allocations-under-international-student-cap.html) |
+| Jan 2025 | Family open work permits narrowed | Fewer spouses qualify, and dependent children no longer qualify. Check this for your own family. | [IRCC notice](https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/changes-open-work-permits-family-members-temporary-residents.html) |
+| Mar 2025 | Express Entry job-offer points removed | A faculty job offer no longer adds Comprehensive Ranking System points. IRCC described the change as temporary. | [IRCC release](https://www.canada.ca/en/immigration-refugees-citizenship/news/2024/12/canada-takes-action-to-reduce-fraud-in-express-entry-system.html) |
+| Feb 2026 | Express Entry researchers category | A new category for researchers with Canadian work experience. We found no researcher-specific draw as of 2026-12-02. | [IRCC release](https://www.canada.ca/en/immigration-refugees-citizenship/news/2026/02/canada-prioritizes-top-talent-in-2026-immigration-express-entry-categories.html) |
+| Nov 2026 | Stipend-paid research counts | Research work paid by stipend now counts as experience under NOC 41200. | [IRCC public policy](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/public-policies/remove-barriers-researchers-express-entry.html) |
+
+Québec runs its own immigration selection; see [Québec](#quebec) below.
 
 Two smaller changes break old links. The Canadian Association of Postdoctoral Scholars is
 now CAPS-ACPP at [capsacpp.ca](https://capsacpp.ca/). NSERC moved to
@@ -28,20 +49,9 @@ now CAPS-ACPP at [capsacpp.ca](https://capsacpp.ca/). NSERC moved to
 
 ## The hiring calendar
 
-A full tenure-track cycle takes about a year. The pattern below is typical, not a rule.
-
-| Stage | Typical months | Notes |
-|---|---|---|
-| Postings | August to November | Watch the job boards from late summer. |
-| Deadlines | October to January | Many ads say "review begins" and stay open until filled. |
-| Interviews | January to April | A remote screen first, then a campus visit. |
-| Offers and start | Spring; start 1 July or later | Negotiation happens in spring. |
-
-Medicine, hospitals and research institutes post all year. Chair-linked hires follow the
-CRC and Impact+ intakes. Québec hires often follow the FRQ cycles.
-
-Draft your statements in the summer before you apply. Ask your referees before the postings
-appear.
+A full tenure-track cycle takes about a year. The [application year](application-year.md)
+page maps it onto a two-year fellowship. Medicine, hospitals and research institutes post
+all year. Chair-linked hires follow the CRC and Impact+ intakes.
 
 ## Canada-specific hiring rules
 
@@ -78,7 +88,7 @@ pages of the places you want.
 | [HigherEdJobs Canada](https://www.higheredjobs.com/canada/) | International | Aggregator with alerts. |
 | Institution HR pages | One institution | Some ads appear only here. |
 
-Many Québec ads expect the new hire to work in French within a few years.
+Many Québec ads expect the new hire to work in French within a few years. See [French at work](#quebec).
 
 ## Open national resources
 
@@ -160,7 +170,59 @@ immigration advisor early.
 - The "Canadians and permanent residents first" rule affects shortlists. Permanent
   residence before you go on the market helps.
 
-## Québec and French-language resources
+(quebec)=
+## Québec
+
+### French at work
+
+The [Charter of the French Language](https://www.legisquebec.gouv.qc.ca/fr/pdf/lc/C-11.pdf),
+as amended by Bill 96 (2022), requires every university to adopt a French-language policy
+(ss. 88.1–88.3). At a francophone university, the policy must cover professors' mastery of
+French, especially at hiring, and French as the language of work. The three designated
+anglophone universities (McGill, Concordia and Bishop's) do not have to set French
+requirements for professors.
+
+| University | French for professors | Source |
+|---|---|---|
+| Université de Montréal | French on arrival, or within 3 years at most. Tenure requires French, except in the most exceptional cases. The policy names no test or level. | [Politique linguistique 10.34 (PDF)](https://secretariatgeneral.umontreal.ca/public/secretariatgeneral/documents/doc_officiels/reglements/administration/adm10_34-politique-linguistique.pdf) |
+| Université de Sherbrooke | A commitment to learn French within a reasonable time, 3 years at most. | [Language policy FAQ](https://www.usherbrooke.ca/langue/le-francais-a-udes/la-politique-linguistique/la-politique-en-questions) |
+| UQAM | Master French, or reach it within an agreed time. For an expert hired without French, this is a condition of keeping the job, subject to the collective agreement. | [Politique no 50 (PDF)](https://instances.uqam.ca/wp-content/uploads/sites/47/2018/05/Politique_no_50.pdf) |
+| Université Laval | French is the language of work. Hiring considers French, and faculty begin French training when required. The policy sets no deadline; the collective agreement may. | [Politique linguistique (PDF)](https://ulaval.ca/sites/default/files/notre-universite/direction-gouv/Documents_officiels/Politiques/Politique_linguistique_de_Universite_Laval.pdf) |
+| McGill | No job requirement. The Mon Français program offers French courses, a course release or a one-year tenure-clock deferral, and refunds of TEFAQ test fees. | [McGill: French language requirements](https://www.mcgill.ca/apo/staff-guides/immigration/french-language-requirements) |
+| Concordia | We found no French requirement for professors. | — |
+
+Ask at interview: what level of French, by when, what support the university gives, and
+whether it affects tenure.
+
+### Immigration targets change every year
+
+Québec selects its own permanent immigrants. A successful applicant receives a Québec
+Selection Certificate (CSQ), then applies to IRCC for permanent residence. Québec sets its
+targets each year, and they are falling.
+
+| Year | Target | Source |
+|---|---|---|
+| 2025 | 50,000, plus uncapped PEQ graduates (about 64,000 in total) | [2025 plan](https://www.quebec.ca/nouvelles/actualites/details/plan-dimmigration-2025-quebec-annonce-un-moratoire-sur-deux-programmes-dimmigration-permanente-59250) |
+| 2026 | About 45,000 (range 43,000–47,000) | [2026 plan](https://www.quebec.ca/nouvelles/actualites/details/planification-pluriannuelle-et-plan-dimmigration-2026-quebec-baisse-ses-seuils-dimmigration-66857), [plan (PDF)](https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/immigration/publications-adm/plan-immigration/PL_immigration_2026_MIFI.pdf) |
+| 2027 onward | 35,000 per year, announced by the new government (sworn in 21 October 2026). No new multi-year plan had been tabled as of 2026-12-02. | [Radio-Canada](https://ici.radio-canada.ca/article/info/2302935/immigration-cibles-pq-inquietude-mundial-chateau-laurier) |
+
+- **PEQ is gone.** The Programme de l'expérience québécoise was abolished on
+  19 November 2025. A 2026 reopening covered only people who were eligible on that date,
+  and it has closed.
+- **PSTQ is the only skilled-worker route.** Stream 1, which covers professors and
+  postdocs, needs oral French at level 7 and written French at level 5 on the Échelle
+  québécoise. See the
+  [PSTQ requirements](https://www.quebec.ca/en/immigration/permanent/skilled-workers/skilled-worker-selection-program/requirements).
+- **Exceptional Talent (Stream 4) has no French requirement.** It needs an achievement on
+  the ministry's list, such as a research chair, or a favourable opinion from the Fonds
+  de recherche du Québec (FRQ). Few people are invited each round.
+- **Temporary status.** Québec requires a Québec Acceptance Certificate (CAQ) only for
+  work that needs an LMIA. See
+  [when a CAQ is not required](https://www.quebec.ca/en/immigration/work-quebec/temporary-workers/temporary-foreign-worker-program/authorizations/application-temporary-selection/situations-quebec-acceptance-certificate-not-required).
+  Postdocs and award holders are LMIA-exempt, so they normally need no CAQ. This is our
+  reading of the two rules together; confirm it with the hiring university.
+
+### French-language funding and support
 
 - [Fonds de recherche du Québec (FRQ)](https://frq.gouv.qc.ca/) — the provincial funder.
   The Research Scholars program
@@ -180,6 +242,7 @@ structure; first-hand negotiation notes. If you have been through a search, open
 ## Related
 
 - [The Job Market](job-market.md) — the hub for this section
+- [The application year](application-year.md) — from late postdoc to first offer
 - [Application materials](application-materials.md) — statements, dossier and CV
 - [Institutional resources](institutional-resources.md) — postdoc offices at 17 universities
 - [Credit and contributions](../governance/credit-and-contributions.md) — ORCID and CRediT on a CV

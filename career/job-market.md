@@ -24,27 +24,33 @@ Most career support for the faculty market belongs to a host institution, but CN
 are spread across the country. These pages collect what is open to everyone, and show
 where the institution-specific resources are:
 
-- [The faculty search in Canada](faculty-search-canada.md) — the 2025–26 policy changes,
-  the hiring calendar, Canadian hiring rules, job boards, interviews, start-up funds,
-  international scholars and Québec.
+- [The faculty search in Canada](faculty-search-canada.md) — the 2024–26 policy and
+  immigration changes, Canadian hiring rules, job boards, interviews, start-up funds,
+  international scholars, and Québec's French and immigration rules.
+- [The application year](application-year.md) — from late postdoc to first offer, mapped
+  onto a two-year fellowship.
 - [Application materials](application-materials.md) — public guides for research,
   teaching and EDI statements, and the Canadian Common CV and Tri-Agency CV.
 - [Institutional resources](institutional-resources.md) — postdoc offices and notable
   programs at 17 universities.
 
-:::{note} This page is a stub
-Needs: the industry equivalents and how to translate a neuroimaging CV; the non-faculty
-research paths — staff scientist, research software engineer, core facility — that are
-common and rarely discussed.
+## Industry
 
-If you have gone through this from a CNS position, you are the right person to write it —
-open a PR.
+- [Industry careers](industry.md) — where CNS skills fit, turning a CV into a résumé,
+  certifications and training, and the industry search in Canada.
+
+:::{note} Still needed
+The non-faculty research paths in depth: staff scientist, research software engineer and
+core facility roles. If you have gone through this from a CNS position, you are the right
+person to write it — open a PR.
 :::
 
 ## Related
 
 - [The faculty search in Canada](faculty-search-canada.md) — rules, calendar, job boards, start-up
+- [The application year](application-year.md) — the faculty timeline
 - [Application materials](application-materials.md) — statements, dossier and CV
+- [Industry careers](industry.md) — CV to résumé, certifications, the search
 - [Institutional resources](institutional-resources.md) — postdoc offices at 17 universities
 - [Conferences and community](conferences-and-community.md) — where much of this begins
 - [Credit and contributions](../governance/credit-and-contributions.md) — ORCID and CRediT on a CV

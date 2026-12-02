@@ -1,7 +1,7 @@
 # Institutional Resources
 
-Every university has a postdoc office, and most have a teaching centre and a career
-centre. Their programs are built for the institution's own postdocs. Many of their pages
+Most universities have a postdoc office or an equivalent unit, and most have a teaching
+centre and a career centre. Their programs are built for the institution's own postdocs. Many of their pages
 and guides are public, though, and many offices share materials or admit outside postdocs
 when asked.
 

@@ -16,15 +16,16 @@ CIHR Project Grant or the NSERC Discovery Grant.
 
 ## Teaching statement and dossier
 
-A teaching dossier (also called a teaching portfolio) holds your teaching philosophy, the
-evidence for it and your development as a teacher. Many Canadian ads ask for one.
+A teaching statement is a one- or two-page account of your teaching philosophy and how you
+apply it. A teaching dossier (also called a teaching portfolio) is longer. It holds the
+statement, the evidence for it and your development as a teacher. Read each ad to see which
+one it asks for. The teaching statement is the first section of a dossier, so the guides
+below cover both.
 
 - [University of Toronto: Developing and Assessing Teaching Dossiers (PDF, 2017)](https://teaching.utoronto.ca/wp-content/uploads/Developing-and-Assessing-Teaching-Dossiers_June2017.pdf)
   — a widely used guide.
 - [UBC Centre for Teaching, Learning and Technology: Portfolios](https://ctlt.ubc.ca/resources/teaching/portfolios/)
   — a self-assessment tool, videos and sample dossiers from UBC faculty.
-- [McGill Teaching and Learning Services: Teaching portfolio](https://www.mcgill.ca/tls/instructors/portfolio)
-  — see the note below.
 
 ## EDI statement
 
@@ -52,11 +53,12 @@ Two CV formats matter once you are hired, and some ads ask for them.
 ## Early-career researcher status
 
 CIHR and NSERC define an early-career researcher (ECR) as someone within 5 years of their
-first independent research appointment. Eligible leaves extend the window. ECR status opens
-dedicated funding, such as the NSERC Discovery Launch Supplement.
+first independent research appointment. Eligible leaves count double toward the window.
+ECR status opens dedicated funding, such as the NSERC Discovery Launch Supplement.
 
 - [CIHR glossary: early career researcher](https://cihr-irsc.gc.ca/e/34190.html)
 - [CIHR career-stage tool](https://cihr-irsc.gc.ca/e/54581.html)
+- [NSERC Discovery Grants: applicant categories](https://nserc-crsng.canada.ca/en/discovery-grants-applicant-categories)
 
 :::{note} Links to check in a browser
 On 2026-12-02 our automated check could not load these pages: the McGill teaching

@@ -7,7 +7,7 @@ sending an application and hearing anything is measured in seasons. Industry tim
 compressed by comparison — weeks rather than months — which means the two searches
 interleave badly if you start them at the same time.
 
-The materials differ more than people expect. A faculty application is a research programme
+The materials differ more than people expect. A faculty application is a research program
 argument: the statement has to describe work that is yours, fundable, and distinct from
 your supervisor's. An industry application is a claim about capability, and the parts of
 this program that read as most valuable there — pipelines, containers, reproducible
@@ -43,6 +43,9 @@ open a PR.
 
 ## Related
 
+- [The faculty search in Canada](faculty-search-canada.md) — rules, calendar, job boards, start-up
+- [Application materials](application-materials.md) — statements, dossier and CV
+- [Institutional resources](institutional-resources.md) — postdoc offices at 17 universities
 - [Conferences and community](conferences-and-community.md) — where much of this begins
 - [Credit and contributions](../governance/credit-and-contributions.md) — ORCID and CRediT on a CV
 - [Releasing data and code](../publishing/data-and-code-release.md) — a citable output is evidence

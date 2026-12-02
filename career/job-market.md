@@ -18,10 +18,22 @@ What a fellowship of this kind signals is worth being deliberate about: independ
 funding, a named methodological specialization, and experience with open data governance.
 Those are concrete things to point at.
 
+## The faculty market in Canada
+
+Most career support for the faculty market belongs to a host institution, but CNS scholars
+are spread across the country. These pages collect what is open to everyone, and show
+where the institution-specific resources are:
+
+- [The faculty search in Canada](faculty-search-canada.md) — the 2025–26 policy changes,
+  the hiring calendar, Canadian hiring rules, job boards, interviews, start-up funds,
+  international scholars and Québec.
+- [Application materials](application-materials.md) — public guides for research,
+  teaching and EDI statements, and the Canadian Common CV and Tri-Agency CV.
+- [Institutional resources](institutional-resources.md) — postdoc offices and notable
+  programs at 17 universities.
+
 :::{note} This page is a stub
-Needs: the academic hiring calendar and when to start; research and teaching statements;
-the industry equivalents and how to translate a neuroimaging CV; interview formats
-including the job talk and the chalk talk; negotiating a startup package; the non-faculty
+Needs: the industry equivalents and how to translate a neuroimaging CV; the non-faculty
 research paths — staff scientist, research software engineer, core facility — that are
 common and rarely discussed.
 
